@@ -183,16 +183,16 @@ COMBO OF OJVM RU COMPONENT 19.32
 The combination patch is identified in available patch metadata as:
 
 ```text
-Patch 40121665
+Patch 39618711
 ```
 
 The associated component identifiers reported in patch metadata are:
 
 | Component | Reported patch ID |
 |---|---|
-| OJVM + GI RU combination | `40121665` |
-| GI RU 19.32 | `39922757` |
-| Database RU 19.32 | `39915792` |
+| OJVM + GI RU combination | `39618711` |
+| GI RU 19.32 | `39467003` |
+| Database RU 19.32 | `39472050` |
 | OJVM RU 19.32 | `39803650` |
 
 **Important:** Confirm these identifiers, their applicability to Linux x86-64, and the exact archive contents in My Oracle Support before installation.
@@ -1743,7 +1743,7 @@ Oracle Grid Infrastructure 19c must be updated to the required Release Update fo
 Launch the installer and apply the Grid Infrastructure Release Update :
 
 ```bash
-[grid@rac1 ~]$ /u01/app/19.0.0/grid/gridSetup.sh -applyRU /u01/patches/40121665/39922757 -applyOneOffs  /u01/patches/40121665/39922757/39922783,/u01/patches/40121665/39803650
+[grid@rac1 ~]$ /u01/app/19.0.0/grid/gridSetup.sh -applyRU /u01/patches/39618711/39467003 -applyOneOffs  /u01/patches/39618711/39467003/39526364,/u01/patches/39618711/39803650
 ```
 
 **Important:** Verify that the extracted patch directory corresponds to the intended Oracle Grid Infrastructure 19c RU 19.32 and follow the patch README for any additional requirements.
