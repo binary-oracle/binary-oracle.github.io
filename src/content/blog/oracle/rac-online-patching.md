@@ -668,7 +668,7 @@ In this demonstration, patch 39057637 was successfully installed across both RAC
 
 The patch was registered in the Oracle Inventory with the `(online)` suffix, and runtime activation was independently confirmed on the connected database instance using `ORADEBUG PATCH LIST`.
 
-Online patching is particularly useful when an urgent fix is required and downtime cannot be scheduled. However, it does not replace routine Release Update maintenance.
+Online patching is particularly useful when an urgent fix is required and downtime cannot be scheduled. 
 
 Always review the patch-specific README, inspect the patch metadata, verify prerequisites, confirm runtime activation on every affected instance, and validate database and application availability.
 
