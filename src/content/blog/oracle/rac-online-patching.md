@@ -1,6 +1,7 @@
 ---
 title: "Online Patching of Oracle RAC 19c"
 description: "Online hot patching of Oracle RAC 19c using OPatch without restarting database instances, demonstrated with interim patch 39057637."
+pubDate: 2026-12-15
 tags:
   - Oracle Database
   - Oracle RAC
